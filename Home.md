@@ -14,11 +14,19 @@ Talkado project was based on different research outcomes that will catalyze a re
 7.  Giving Back
 8.  Fast Processing Speed
 
+# 📌Talkado Utility
+
+* PAYMENT for processing transactions online.
+* FUNDING NGO’s that are helping to fight climate change and humanitarian crises.
+* Used for GOVERNANCE votes to determine how Talkado resources are allocated.
+* As a means of REWARD or to incentivize the Talkado Community.
+
+
 
 # 🌐Talkado  Official Website: 
  (https://talkado.finance/) https://talkado.finance               
 
-Talkado is using the power of Defi to fight against climate change and humanitarian crises globally by maintaining charitable wallet. 1% from all transactions will be reserve for selected charities.
+Talkado is using the power of Defi to fight against climate change and humanitarian crises globally by maintaining a charitable wallet. 1% from all transactions will be reserve for selected charities.
 
 # Talkado Coin Details
 Name:  Talkado
